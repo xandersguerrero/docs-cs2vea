@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://notes-q27lxe.pulaucuan.sbs/sitemap.xml
